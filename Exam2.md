@@ -48,7 +48,7 @@
 
 ### Please find the contributions of other team members from these links
 
-Part 1(25%) - Ravindhar Reddy Chennapareddy - Class Id -10
+Part 1(25%) - [Ravindhar Reddy Chennapareddy - Class Id -10](https://github.com/chravi414/BDP/wiki/Exam-2)
 
 Part 2(25%) - Anmisha Brahmadevara- Class Id: 14
 
