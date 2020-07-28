@@ -11,18 +11,55 @@
 ## Part 3
 
 ### Spark Streaming Task : Perform Word-Count on Twitter Streaming Data (any topic) using Spark.
- 
+
+**Getting data from twitter to stream**
+
+* Take the twitter developer account access and add the access keys pass them to requests_oauthlib.OAuth1
+
+* Define to functions one to get the twitter data and one to send the data to spark
+
+* Initialize the Socket and bind with IP and port number
+
+* Get the response from the getting_tweets() function and pass it to the tweets_spark(res, conn) along with the connection value we get
+
+* In getting_tweets() we give the url and what data to get using query_data, get the response and pass further
+
+* In tweets_spark(res, conn) we iterate through the response data passed and pass the text from the tweets to the tcp connection.
+
 ![](https://user-images.githubusercontent.com/60241219/88605917-e794e280-d040-11ea-92d9-e4d4688b3aaf.PNG)
 
 ![](https://user-images.githubusercontent.com/60241219/88605919-e794e280-d040-11ea-9616-5afd53cc0e18.PNG)
+
+
+
+**Wordcount for the streaming data**
+
+* Initialize the spark and streaming context, Get the stream data from the socket with IP and port number
+
+* Split the data using the space as delimiter and map the words with key and value
+
+* We have defined two functions one to get the aggregate count of each word and next for rdd processing
+
+* So first we get the aggregate count of the words and them pass it to rdd processing
+
+* In RDD processing we convert RDD to row RDD and create a table with the dataframe
+
+* Write a sql query to get the the words and word count from the table
+
+* Display the table and run this for evary 5secs of stream data
 
 ![](https://user-images.githubusercontent.com/60241219/88605920-e82d7900-d040-11ea-8709-200dfeadc846.PNG)
 
 ![](https://user-images.githubusercontent.com/60241219/88605921-e82d7900-d040-11ea-9211-ec56fd7ec599.PNG)
 
+
 ## Output:
 
+### Twitter streaming data
+
 ![](https://user-images.githubusercontent.com/60241219/88606300-eca66180-d041-11ea-9d15-00e3d71ac511.PNG)
+
+### Word counts after streaming
 
 ![](https://user-images.githubusercontent.com/60241219/88605906-e5cb1f00-d040-11ea-877d-5734e2671f74.PNG)
 
