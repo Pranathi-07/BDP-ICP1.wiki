@@ -93,3 +93,24 @@ Part 4(25%) - Sowmya Reddy Katukuri - Class Id: 2
 
 # Part-5
 
+### Idea of the work done
+
+The basic idea is to Implement hadoop mapreduce and run MapReduce job on Apache Spark, perform different queries on dataframes in spark, perform wordcount on spark streaming data and application of algorithms on spark graphs with the given datasets.
+
+### Usage in today’s World
+
+By implementing the spark mapreduce on facebook mutual friends we can reduce the effort of calculating as the data changes every second, By applying the spark queries on the dataframes we can get different patterns on the data and about the data, while performing the wordcount on the text data of the twitter we know the trending subject or the trending topics around the world.
+
+### My part of Work
+
+I worked on streaming the twitter data and wordcount for the data
+
+Got the twitter developer account access to get the keys for implemetation. Using those keys we have passed the authentication and got the twitter data and stream the data using socket. Collecting the data from the stream, split and map the words. pass the pairs of words to the aggregate function to add them to the previous count and convert the To row RDD's. Save it as a temporary table and write a sql query to gwt the words and its count.
+
+### Challenges faced
+
+No major challenges faced but little struggle while converting the RDD to row RDD's and the querying
+
+### Integrations
+
+While integrating as we have different parts of the project we have a common git repository to commit all the parts of the code
