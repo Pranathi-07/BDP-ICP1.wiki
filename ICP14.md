@@ -76,4 +76,28 @@
 
 **b.Logistic Regression**
 
+* Initialize the spark session 
+
+* Load the data from the csv file into a dataframe
+
+* Instantiate the vector assembler and transform the data using the variable
+
+Instantiate the linearregression and train the model with the data
+
+Get the coefficient and Intercept values
+
+Using the model summary get the total iterations, objective History, RMSE and r2 scores.
+
+Create a sub dataframe and apply logistic regression on the data 
+
+Using the model get the coefficient, Intercept values, Multinomial coefficients and multinomial Intercept values
+
+![](https://user-images.githubusercontent.com/60241219/88753891-053a7880-d123-11ea-8b71-ed88dfe16955.PNG)
+
+### Outputs
+
+![](https://user-images.githubusercontent.com/60241219/88753889-053a7880-d123-11ea-96dd-9a39fa461c40.PNG)
+
+![](https://user-images.githubusercontent.com/60241219/88753890-053a7880-d123-11ea-875b-6794c6c3d64d.PNG)
+
 
